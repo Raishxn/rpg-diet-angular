@@ -1,0 +1,47 @@
+{
+  "LOGIN": {
+    "TITLE": "RPG DIET",
+    "SUBTITLE": "Evolve your body like a game.",
+    "EMAIL": "Email",
+    "USERNAME": "Username or Email",
+    "USERNAME_REG": "Username",
+    "PASSWORD": "Password",
+    "FORGOT_PASSWORD": "Forgot password?",
+    "BTN_ENTER": "Enter Tavern",
+    "BTN_LOADING": "Connecting...",
+    "OR": "Or",
+    "NO_ACCOUNT": "Don't have an character yet?",
+    "CREATE_LINK": "Create Character"
+  },
+  "HUD": {
+    "LOADING": "Loading Character...",
+    "LEVEL": "LVL",
+    "CLASS": "Class",
+    "WARRIOR": "Warrior",
+    "RANKED": "Ranked",
+    "EXPERIENCE": "EXPERIENCE",
+    "BASE_ATTRIBUTES": "Base Attributes",
+    "STR": "STRENGTH (STR)",
+    "DEX": "DEXTERITY (DEX)",
+    "VIT": "VITALITY (VIT)",
+    "NUTRITION": "Nutrition (Today)",
+    "CALORIES": "Meals Calories",
+    "PROT": "PROT",
+    "CARB": "CARB",
+    "FAT": "FAT",
+    "NO_DIET": "Diet data not found."
+  },
+  "SIDEBAR": {
+    "MENU": "Tavern Menu",
+    "STATUS": "Status (HUD)",
+    "DIARY": "Diary & Quests",
+    "WORKOUT": "Training (Gym)",
+    "RANKING": "Ranking (Guild)",
+    "INVENTORY": "Food Inventory"
+  },
+  "SETTINGS": {
+    "THEME": "Toggle Theme",
+    "LANGUAGE": "Toggle Language",
+    "LOGOUT": "Logout"
+  }
+}

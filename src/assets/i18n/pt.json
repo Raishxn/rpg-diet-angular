@@ -1,0 +1,47 @@
+{
+  "LOGIN": {
+    "TITLE": "RPG DIET",
+    "SUBTITLE": "Evolua seu corpo como em um jogo.",
+    "EMAIL": "Email",
+    "USERNAME": "Usuário ou Email",
+    "USERNAME_REG": "Nome de Usuário",
+    "PASSWORD": "Senha",
+    "FORGOT_PASSWORD": "Esqueceu a senha?",
+    "BTN_ENTER": "Entrar na Taverna",
+    "BTN_LOADING": "Conectando...",
+    "OR": "Ou",
+    "NO_ACCOUNT": "Ainda não tem conta?",
+    "CREATE_LINK": "Criar Personagem"
+  },
+  "HUD": {
+    "LOADING": "Carregando Personagem...",
+    "LEVEL": "NVL",
+    "CLASS": "Classe",
+    "WARRIOR": "Guerreiro(a)",
+    "RANKED": "Ranked",
+    "EXPERIENCE": "EXPERIÊNCIA",
+    "BASE_ATTRIBUTES": "Atributos Base",
+    "STR": "FORÇA (STR)",
+    "DEX": "DESTREZA (DEX)",
+    "VIT": "RESISTÊNCIA (VIT)",
+    "NUTRITION": "Nutrição (Hoje)",
+    "CALORIES": "Calorias Refeições",
+    "PROT": "PROT",
+    "CARB": "CARB",
+    "FAT": "GORD",
+    "NO_DIET": "Dados da dieta não encontrados."
+  },
+  "SIDEBAR": {
+    "MENU": "Menu da Taverna",
+    "STATUS": "Status (HUD)",
+    "DIARY": "Diário e Missões",
+    "WORKOUT": "Treinamento (Academia)",
+    "RANKING": "Ranking (Guilda)",
+    "INVENTORY": "Inventário de Alimentos"
+  },
+  "SETTINGS": {
+    "THEME": "Mudar Tema",
+    "LANGUAGE": "Mudar Idioma",
+    "LOGOUT": "Sair"
+  }
+}
